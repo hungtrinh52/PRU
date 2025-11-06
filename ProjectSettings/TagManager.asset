@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Gem
+  - Cherry
+  - Skill
+  - Wall
+  - Boss
+  - Minions
+  - Trap
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Skill
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3138727273
+    locked: 0
+  - name: Background2
+    uniqueID: 2143226529
+    locked: 0
+  - name: ForeGround
+    uniqueID: 1052264831
+    locked: 0
+  - name: Ground
+    uniqueID: 980057653
+    locked: 0
+  - name: Item
+    uniqueID: 1480223425
+    locked: 0
+  - name: PLayer
+    uniqueID: 2632738815
+    locked: 0
+  - name: Skill
+    uniqueID: 3077247385
+    locked: 0
+  - name: Boss
+    uniqueID: 1283055293
+    locked: 0
+  - name: UI
+    uniqueID: 3900645041
+    locked: 0
+  - name: Trap
+    uniqueID: 654293405
+    locked: 0
